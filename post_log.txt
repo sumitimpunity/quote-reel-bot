@@ -31,3 +31,4 @@
 2026-11-30 13:06:23  Post with audio failed (400 Cannot call API for app 1753668559461894 on behalf of user 122095621527566181); retrying without audio
 2026-11-30 20:08:53  Post with audio failed (400 Cannot call API for app 1753668559461894 on behalf of user 122095621527566181); retrying without audio
 2026-12-01 00:15:17  Post with audio failed (400 Cannot call API for app 1753668559461894 on behalf of user 122095621527566181); retrying without audio
+2026-12-01 05:36:33  Post with audio failed (400 Cannot call API for app 1753668559461894 on behalf of user 122095621527566181); retrying without audio
