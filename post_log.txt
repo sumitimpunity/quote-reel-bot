@@ -51,3 +51,4 @@
 2026-12-05 11:37:26  Post with audio failed (400 API access blocked.); retrying without audio
 2026-12-05 16:17:28  Post with audio failed (400 API access blocked.); retrying without audio
 2026-12-05 19:26:43  Post with audio failed (400 API access blocked.); retrying without audio
+2026-12-05 22:12:35  Post with audio failed (400 API access blocked.); retrying without audio
